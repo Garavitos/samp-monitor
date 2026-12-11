@@ -378,3 +378,4 @@ timestamp_utc,online,players,maxplayers,ping_ms,hostname,gamemode,weather,worldt
 2026-12-09 05:06:00,True,6,599,106.5,Los Santos Miestelis,LSM 2.3.1 LT,14,7:00,DROP 41->6 - likely restart (RR)
 2026-12-09 18:54:34,True,53,599,129.2,Los Santos Miestelis,LSM 2.3.1 LT,2,7:00,
 2026-12-10 07:59:56,True,10,599,146.3,Los Santos Miestelis,LSM 2.3.1 LT,14,7:00,DROP 53->10 - likely restart (RR)
+2026-12-11 01:21:28,True,2,599,187.1,Los Santos Miestelis,LSM 2.3.1 LT,4,7:00,DROP 10->2 - likely restart (RR)
